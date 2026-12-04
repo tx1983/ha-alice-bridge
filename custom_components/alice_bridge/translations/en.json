@@ -1,0 +1,40 @@
+{
+  "title": "Alice → Assist",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Alice → Assist",
+        "data": {
+          "agent_id": "Assist agent",
+          "llm_agent_id": "LLM agent",
+          "llm_enabled": "Send unrecognized phrases to the LLM"
+        },
+        "data_description": {
+          "agent_id": "Use the local Home Assistant agent: Alice waits about 3 seconds",
+          "llm_agent_id": "Gets phrases the local agent didn't understand",
+          "llm_enabled": "Same as switch.alice_bridge_llm"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Alice → Assist",
+        "data": {
+          "agent_id": "Assist agent",
+          "llm_agent_id": "LLM agent",
+          "llm_enabled": "Send unrecognized phrases to the LLM"
+        },
+        "data_description": {
+          "agent_id": "Use the local Home Assistant agent: Alice waits about 3 seconds",
+          "llm_agent_id": "Gets phrases the local agent didn't understand",
+          "llm_enabled": "Same as switch.alice_bridge_llm"
+        }
+      }
+    }
+  }
+}

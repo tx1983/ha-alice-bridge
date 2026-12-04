@@ -1,0 +1,40 @@
+{
+  "title": "Алиса → Assist",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Алиса → Assist",
+        "data": {
+          "agent_id": "Агент Assist",
+          "llm_agent_id": "LLM-агент",
+          "llm_enabled": "Отдавать непонятые фразы LLM"
+        },
+        "data_description": {
+          "agent_id": "Для быстрых ответов лучше локальный Home Assistant: Алиса ждёт ответ около 3 секунд",
+          "llm_agent_id": "Сюда уходят фразы, которые локальный Assist не понял",
+          "llm_enabled": "То же, что переключатель switch.alice_bridge_llm"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Уже настроено"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Алиса → Assist",
+        "data": {
+          "agent_id": "Агент Assist",
+          "llm_agent_id": "LLM-агент",
+          "llm_enabled": "Отдавать непонятые фразы LLM"
+        },
+        "data_description": {
+          "agent_id": "Для быстрых ответов лучше локальный Home Assistant: Алиса ждёт ответ около 3 секунд",
+          "llm_agent_id": "Сюда уходят фразы, которые локальный Assist не понял",
+          "llm_enabled": "То же, что переключатель switch.alice_bridge_llm"
+        }
+      }
+    }
+  }
+}

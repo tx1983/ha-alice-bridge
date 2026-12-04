@@ -1,0 +1,19 @@
+{
+  "domain": "alice_bridge",
+  "name": "Алиса → Assist",
+  "codeowners": [
+    "@tx1983"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "conversation"
+  ],
+  "documentation": "https://github.com/tx1983/ha-alice-bridge",
+  "integration_type": "service",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/tx1983/ha-alice-bridge/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}
